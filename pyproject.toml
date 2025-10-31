@@ -1,0 +1,44 @@
+[tool.poetry]
+name = "ton-watch-api"
+version = "0.1.0"
+description = ""
+authors = ["Your Name <your.email@example.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.12"
+fastapi = "^0.111.0"
+pydantic = "^2.8.2"
+sqlalchemy = "^2.0.31"
+asyncpg = "^0.29.0"
+pydantic-settings = "^2.3.4"
+sqlmodel = {extras = ["asyncio"], version = "^0.0.19"}
+uvicorn = "^0.30.1"
+pytest = "^8.2.2"
+pytest-asyncio = "^0.23.8"
+anyio = "^4.4.0"
+sqlalchemy-utils = "^0.41.2"
+absl-py = "^2.1.0"
+pytest-ordering = "^0.6"
+aioboto3 = "^13.1.1"
+python-multipart = "^0.0.9"
+elasticsearch = "^8.15.0"
+psycopg2-binary = "^2.9.9"
+pyjwt = "^2.9.0"
+faker = "^28.4.1"
+pytest-order = "^1.3.0"
+sentry-sdk = "^2.19.2"
+opensearch-py = {extras = ["async"], version = "^2.8.0"}
+redis = "^6.1.0"
+celery = "^5.5.2"
+python-dotenv = "^1.0.0"
+pytoniq = "^0.1.32"
+prometheus-client = "^0.20.0"
+click = "^8.0.0"
+alembic = "^1.13.0"
+pytest-allure-adaptor = "^2.13.0"
+allure-pytest = "^2.13.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
